@@ -1,0 +1,143 @@
+{
+  "patient": {
+    "id": "PAT-001",
+    "name": {
+      "given": "John",
+      "family": "Doe"
+    },
+    "gender": "male",
+    "birthDate": "1980-05-14",
+    "mrn": "MRN-123456",
+    "contact": {
+      "phone": "+1-555-123-4567",
+      "email": "john.doe@example.com"
+    },
+    "address": {
+      "line": ["123 Main St"],
+      "city": "Indianapolis",
+      "state": "IN",
+      "postalCode": "46204",
+      "country": "US"
+    }
+  },
+  "problems": [
+    {
+      "id": "PROB-001",
+      "code": {
+        "system": "ICD-10",
+        "code": "E11.9",
+        "display": "Type 2 diabetes mellitus without complications"
+      },
+      "onsetDate": "2015-03-01",
+      "status": "active",
+      "notes": "Diagnosed after routine screening; managed with lifestyle + metformin."
+    },
+    {
+      "id": "PROB-002",
+      "code": {
+        "system": "ICD-10",
+        "code": "I10",
+        "display": "Essential (primary) hypertension"
+      },
+      "onsetDate": "2018-07-10",
+      "status": "active",
+      "notes": "Home BP monitoring recommended; target <130/80."
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-001",
+      "drug": {
+        "name": "Metformin",
+        "form": "tablet",
+        "strength": "500 mg"
+      },
+      "sig": "Take 1 tablet by mouth twice daily with meals.",
+      "startDate": "2015-03-05",
+      "status": "active",
+      "indicationProblemId": "PROB-001"
+    },
+    {
+      "id": "MED-002",
+      "drug": {
+        "name": "Lisinopril",
+        "form": "tablet",
+        "strength": "10 mg"
+      },
+      "sig": "Take 1 tablet by mouth once daily.",
+      "startDate": "2018-07-15",
+      "status": "active",
+      "indicationProblemId": "PROB-002"
+    }
+  ],
+  "allergies": [
+    {
+      "id": "ALG-001",
+      "substance": {
+        "name": "Penicillin",
+        "code": {
+          "system": "RXNORM",
+          "code": "7980"
+        }
+      },
+      "reaction": "Rash and itching",
+      "severity": "moderate",
+      "status": "active",
+      "recordedDate": "2010-09-21"
+    }
+  ],
+  "encounters": [
+    {
+      "id": "ENC-001",
+      "date": "2024-01-10",
+      "type": "Office Visit",
+      "location": "Primary Care Clinic",
+      "reason": "Diabetes follow-up",
+      "provider": {
+        "name": "Dr. Jane Smith",
+        "specialty": "Internal Medicine"
+      },
+      "vitals": {
+        "bloodPressure": "128/78",
+        "heartRate": 76,
+        "temperatureC": 36.8,
+        "weightKg": 82.0
+      },
+      "assessments": [
+        "Diabetes stable, A1c 7.1%",
+        "Blood pressure at goal"
+      ],
+      "plan": [
+        "Continue current medications",
+        "Recheck labs in 6 months",
+        "Encourage 30 minutes walking 5 days/week"
+      ]
+    },
+    {
+      "id": "ENC-002",
+      "date": "2024-07-15",
+      "type": "Office Visit",
+      "location": "Primary Care Clinic",
+      "reason": "Hypertension and diabetes follow-up",
+      "provider": {
+        "name": "Dr. Jane Smith",
+        "specialty": "Internal Medicine"
+      },
+      "vitals": {
+        "bloodPressure": "136/86",
+        "heartRate": 80,
+        "temperatureC": 36.7,
+        "weightKg": 84.5
+      },
+      "assessments": [
+        "Slight increase in blood pressure",
+        "A1c 7.4% – borderline rise"
+      ],
+      "plan": [
+        "Reinforce low-salt diet",
+        "Consider increasing lisinopril if BP remains elevated",
+        "Repeat BP check in 3 months"
+      ]
+    }
+  ]
+}
